@@ -1,5 +1,5 @@
 // Φύλακας: keeps the app working without internet.
-const CACHE = "fylakas-v8";
+const CACHE = "fylakas-v9";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "scams.json"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
