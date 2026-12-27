@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="el"><head><meta charset="utf-8">
+<script>/* 27-12-2026: ανοίγει στα ελληνικά. Κύπρος, Ελλάδα ή συσκευή στα ελληνικά: σε κάθε νέο άνοιγμα. Αλλού: κρατά τη γλώσσα που διάλεξε ο ίδιος ο επισκέπτης */(function(){try{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var home=/Nicosia|Famagusta|Athens/.test(z)||/^el/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''),K={'fylakas_lang':'"el"'};for(var k in K){if(sessionStorage.getItem('anoigma-'+k))continue;sessionStorage.setItem('anoigma-'+k,'1');if(home||localStorage.getItem(k)===null)localStorage.setItem(k,K[k])}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Φύλακας: δωρεάν ελληνική εφαρμογή προστασίας από απάτες σε μηνύματα και τηλεφωνήματα.">
 <meta name="theme-color" content="#4A2A85">
@@ -707,13 +708,7 @@ input.numin{font-size:1.5rem;letter-spacing:.04em;font-variant-numeric:tabular-n
   // ---------- language (Ελληνικά / English) ----------
   var LANG = (function(){
     var saved = load("lang", null); if(saved==="el" || saved==="en") return saved;
-    try{
-      var ls = (navigator.languages || [navigator.language || ""]).join(",").toLowerCase();
-      if(/(^|,)el\b/.test(ls)) return "el";
-      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-      if(/Nicosia|Athens|Famagusta/.test(tz)) return "el";
-    }catch(e){}
-    return "en";
+    return "el"; // 27-12-2026: πρώτα ελληνικά
   })();
   // A bilingual text: turns into the current language whenever it is shown.
   function L(gr, en){ return { gr:gr, en:en, toString:function(){ return LANG==="en" ? this.en : this.gr; } }; }
