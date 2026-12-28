@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-28",
  "scams": [
+  {
+   "id": "after-cyberattack",
+   "date": "2026-12-26",
+   "area": "local",
+   "cat": "tech",
+   "where": "Ελλάδα και Κύπρος",
+   "t": "«Λόγω της κυβερνοεπίθεσης, επιβεβαιώστε τα στοιχεία σας»",
+   "say": "«Δεχθήκαμε κυβερνοεπίθεση. Για να μη χάσετε τα χρήματά σας, πείτε μας τον κωδικό που σας στείλαμε ή πατήστε εδώ.»",
+   "what": "Όταν ακούγεται στις ειδήσεις μια επίθεση σε τράπεζα, κατάστημα ή υπηρεσία, οι απατεώνες εκμεταλλεύονται τον φόβο μας. Αν έχουν διαρρεύσει στοιχεία, μπορεί να ξέρουν το όνομα, το τηλέφωνο ή και τον αριθμό λογαριασμού σας (IBAN). Αυτό δεν σημαίνει ότι είναι αληθινοί.",
+   "doit": "Κλείστε το τηλέφωνο και μην πατήσετε κανέναν σύνδεσμο. Μη δώσετε ποτέ κωδικό, ούτε αυτόν που έρχεται με μήνυμα. Καλέστε εσείς την τράπεζα, στον αριθμό που γράφει πίσω η κάρτα σας.",
+   "where_en": "Greece and Cyprus",
+   "t_en": "“Because of the cyberattack, please confirm your details”",
+   "say_en": "“We have had a cyberattack. To keep your money safe, tell us the code we sent you or tap here.”",
+   "what_en": "When an attack on a bank, shop or public service is in the news, scammers take advantage of our fear. If data has leaked, they may know your name, your phone number or even your account number (IBAN). That does not mean they are genuine.",
+   "doit_en": "Hang up and don’t tap any link. Never give out a code, not even one sent to you by text. Call the bank yourself, on the number on the back of your card."
+  },
+  {
+   "id": "taxisnet-password-gr",
+   "date": "2026-12-08",
+   "area": "local",
+   "cat": "authority",
+   "where": "Ελλάδα",
+   "t": "Μήνυμα «από την ΑΑΔΕ» για αλλαγή κωδικού TAXISnet",
+   "say": "«Έγινε κυβερνοεπίθεση. Αλλάξτε αμέσως τον κωδικό σας στο TAXISnet από τον σύνδεσμο.»",
+   "what": "Το μήνυμα (SMS ή email) μοιάζει με επίσημο της εφορίας. Ο σύνδεσμος ανοίγει ψεύτικη σελίδα, που κλέβει τους κωδικούς και τα φορολογικά σας στοιχεία.",
+   "doit": "Μην ανοίξετε τον σύνδεσμο: η ΑΑΔΕ δεν στέλνει συνδέσμους. Για να αλλάξετε κωδικό, γράψτε εσείς τη διεύθυνση myaade.gov.gr. Αν δώσατε ήδη τον κωδικό σας, αλλάξτε τον αμέσως εκεί και καλέστε το 11188.",
+   "where_en": "Greece",
+   "t_en": "Message “from the tax office” to change your TAXISnet password",
+   "say_en": "“There has been a cyberattack. Change your TAXISnet password now using this link.”",
+   "what_en": "The message (text or email) looks like an official one from the Greek tax authority (AADE). The link opens a fake page that steals your passwords and tax details.",
+   "doit_en": "Don’t open the link: AADE does not send links. To change your password, type myaade.gov.gr yourself. If you have already given your password, change it there at once and call 11188."
+  },
   {
    "id": "bank-link-cy",
    "date": "2026-06-01",
@@ -1464,6 +1496,13 @@
    "p": "(φυλαξουμε|φυλαξη|ασφαλη φυλαξη)[^.]{0,50}(κοσμηματ|μετρητα|χρυσαφ|χρηματα)|keep (your )?(jewel|cash|valuables)[^.]{0,20}safe",
    "why": "Θέλουν να «φυλάξουν» τα κοσμήματα ή τα μετρητά σας. Καμία αρχή δεν το κάνει ποτέ.",
    "why_en": "They want to “keep your jewellery or cash safe”. No authority ever does this."
+  },
+  {
+   "id": "cyberattack-pretext",
+   "p": "(κυβερνοεπιθεσ|cyber ?attack)[^.]{0,140}(επιβεβαιωσ|κωδικ|συνδεσμ|πατηστε|confirm|password|link|click)|(αλλαξτε|επιβεβαιωστε)[^.]{0,60}taxisnet",
+   "w": 2,
+   "why": "Επικαλείται κυβερνοεπίθεση για να σας βιάσει. Μην πατήσετε σύνδεσμο. Μπείτε ή καλέστε εσείς.",
+   "why_en": "It uses a cyberattack to rush you. Don’t tap a link. Log in or call them yourself."
   }
  ]
 }
