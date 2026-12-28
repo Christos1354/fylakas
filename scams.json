@@ -2,6 +2,22 @@
  "updated": "2026-12-28",
  "scams": [
   {
+   "id": "phone-company-offer-canada",
+   "date": "2026-12-16",
+   "area": "world",
+   "cat": "tech",
+   "where": "Καναδάς",
+   "t": "Ψεύτικη προσφορά από την «εταιρεία κινητής» σας",
+   "say": "«Σας καλώ από την εταιρεία του κινητού σας. Έχουμε μια μοναδική προσφορά για εσάς. Πατήστε τον σύνδεσμο που σας στείλαμε, για να επιβεβαιώσουμε τα στοιχεία σας.»",
+   "what": "Ο απατεώνας παριστάνει τον υπάλληλο γνωστής εταιρείας τηλεφωνίας. Σας υπόσχεται μια δελεαστική προσφορά ή λέει ότι υπάρχει πρόβλημα με τον λογαριασμό σας, για να πάρει τα προσωπικά ή τα τραπεζικά σας στοιχεία. Κάποια θύματα χρεώθηκαν για συσκευές που δεν ήθελαν να αγοράσουν.",
+   "doit": "Κλείστε το τηλέφωνο. Μην πατήσετε τον σύνδεσμο και μη δώσετε στοιχεία ή κωδικούς. Αν σας ενδιαφέρει η προσφορά, καλέστε εσείς την εταιρεία, στον αριθμό που γράφει ο λογαριασμός σας. Το ίδιο κόλπο μπορεί να γίνει σε κάθε χώρα.",
+   "where_en": "Canada",
+   "t_en": "A fake offer from your “mobile phone company”",
+   "say_en": "“I’m calling from your mobile phone company. We have a special offer just for you. Tap the link we sent you so we can confirm your details.”",
+   "what_en": "The scammer pretends to work for a well-known phone company. They promise a tempting offer, or say there is a problem with your account, to get your personal or bank details. Some victims were charged for devices they never meant to buy.",
+   "doit_en": "Hang up. Don’t tap the link, and don’t give out any details or codes. If the offer interests you, call the company yourself, on the number shown on your bill. The same trick can happen in any country."
+  },
+  {
    "id": "passport-sites-usa",
    "date": "2026-12-22",
    "area": "world",
