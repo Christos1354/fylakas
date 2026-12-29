@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "scams": [
+  {
+   "id": "police-whatsapp-cy",
+   "date": "2026-12-29",
+   "area": "local",
+   "where": "Κύπρος",
+   "t": "Ψεύτικη Αστυνομία στο WhatsApp, με φωτογραφία του Εκπροσώπου Τύπου",
+   "say": "«Σας καλούμε από την Αστυνομία Κύπρου για τον λογαριασμό σας.» Συχνά μιλούν στα αγγλικά.",
+   "what": "Στις 29 Δεκεμβρίου 2026 η Αστυνομία Κύπρου προειδοποίησε ξανά για αυτές τις κλήσεις. Οι απατεώνες βάζουν ως εικόνα προφίλ τη φωτογραφία του Εκπροσώπου Τύπου της Αστυνομίας και χρησιμοποιούν διαφορετικούς αριθμούς. Η πραγματική Αστυνομία δεν ζητά ποτέ προσωπικά ή τραπεζικά στοιχεία, κωδικούς ή χρήματα μέσω WhatsApp.",
+   "doit": "Κλείστε και μην πατήσετε κανέναν σύνδεσμο. Αν ανησυχείτε, καλέστε εσείς το 112 ή το 199. Αν δώσατε ήδη στοιχεία, καλέστε αμέσως την τράπεζά σας.",
+   "where_en": "Cyprus",
+   "t_en": "Fake police on WhatsApp, using the Press Officer’s photo",
+   "say_en": "“This is the Cyprus Police calling about your bank account.” They often speak English.",
+   "what_en": "On 29 December 2026 the Cyprus Police warned again about these calls. The scammers use the photo of the police Press Officer as their profile picture and use different phone numbers. The real police never ask for personal or bank details, passwords or money through WhatsApp.",
+   "doit_en": "Hang up and don’t tap any link. If you are worried, call 112 or 199 yourself. If you already gave details, call your bank at once.",
+   "cat": "authority"
+  },
   {
    "id": "phone-company-offer-canada",
    "date": "2026-12-16",
@@ -112,22 +128,6 @@
    "what_en": "In June 2026 a 76-year-old woman in Cyprus lost €42,500 by tapping a link like this.",
    "doit_en": "Don’t tap it. Call your bank yourself on the number on the back of your card.",
    "cat": "bank"
-  },
-  {
-   "id": "police-whatsapp-cy",
-   "date": "2026-07-11",
-   "area": "local",
-   "where": "Κύπρος",
-   "t": "Ψεύτικη Αστυνομία στο WhatsApp",
-   "say": "«Σας καλούμε από την Αστυνομία Κύπρου για τον λογαριασμό σας.»",
-   "what": "Η Αστυνομία δεν τηλεφωνεί μέσω WhatsApp και δεν ζητά ποτέ τραπεζικά στοιχεία.",
-   "doit": "Κλείστε. Αν ανησυχείτε, καλέστε εσείς το 112 ή το 199.",
-   "where_en": "Cyprus",
-   "t_en": "Fake police on WhatsApp",
-   "say_en": "“This is the Cyprus Police calling about your bank account.”",
-   "what_en": "The police do not call through WhatsApp and never ask for bank details.",
-   "doit_en": "Hang up. If you are worried, call 112 or 199 yourself.",
-   "cat": "authority"
   },
   {
    "id": "power-leak-gr",
@@ -1273,6 +1273,13 @@
    "w": 3,
    "why": "Λέει πως είναι η Αστυνομία μέσα από WhatsApp ή Viber. Η Αστυνομία δεν επικοινωνεί έτσι.",
    "why_en": "It claims to be the police on WhatsApp or Viber. The police don’t contact people that way."
+  },
+  {
+   "id": "police-english",
+   "p": "(whatsapp|viber)[^.]{0,60}\\bpolice\\b|\\bpolice\\b[^.]{0,60}(whatsapp|viber)|this is (the )?(cyprus )?police|(calling|contacting)( you)? (from|on behalf of) (the )?(cyprus )?police|cyprus ?police ?122",
+   "w": 3,
+   "why": "Κάποιος λέει στα αγγλικά πως είναι η Αστυνομία. Η πραγματική Αστυνομία δεν ζητά στοιχεία ή χρήματα μέσω WhatsApp ή Viber.",
+   "why_en": "Someone claims to be the police. The real police never ask for details or money on WhatsApp or Viber."
   },
   {
    "id": "safe-account",
